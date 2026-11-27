@@ -47,69 +47,53 @@ button:hover{
     gap:12px;
 }
 
+
 /* NETRA logo styling */
 .brand-logo
 { background: #287ee8;
     border-radius: 10px;
- padding: 12px 16px;
- font-size: 23px;
- font-weight: bold;
+    padding: 12px 16px;
+    font-size: 23px;
+    font-weight: bold;
+}
+.brand h1{
+    color:#54a5ff;
+    letter-spacing:3px;
+}
+.brand p{
+    font-size:9px;
+    color:#91a8c5;
+}
+nav{
+    display:flex;
+    gap:20px;
+
+}
+nav a{
+    color:#aebed3;
+    text-decoration:none;
+    font-size:13px;
 }
 
-/* Project title and subtitle */
-.brand h1
-{ 
- color: #54a5ff;
- letter-spacing: 3px;
+nav a:hover{
+    color:#54a5ff;
 }
-.brand p {
- font-size: 9px;
- color: #91a8c5;
+.header-right{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#39d6a0;
+    font-size:11px;
 }
-
-nav
-{
- display: flex;
-gap: 20px;
+.online-dot{
+    width:9px;
+    height:9px;
+    background:#39d6a0;
+    border-radius:50%;
 }
-
-/* Navigation link styling */
-nav a
-{
-color: #aebed3;
- text-decoration: none;
- font-size: 13px;
-}
-
-/* Navigation hover effect */
-nav a:hover
-{
- color: #54a5ff;
-}
-
-/* System status and clock layout */
-.header-right
-{
-     display: flex;
-align-items: center;
-gap: 8px;
- color: #39d6a0;
-font-size: 11px;
-}
-
-/* Green circle indicating online status */
-.online-dot
-{
- width: 9px;
- height: 9px;
- background: #39d6a0;
-border-radius: 50%;
-}
-
-/* Digital clock styling */
-#clock
-{
- color: white;
- margin-left: 10px;
- font-family: monospace;
+#clock {
+    color: white;
+    margin-left: 10px;
+    font-family: monospace;
+    font-size: 12px;
 }
