@@ -97,3 +97,176 @@ nav a:hover{
     font-family: monospace;
     font-size: 12px;
 }
+.page{
+    padding: 35px 5%;
+}
+.page{
+    color: #91a8c5;
+}
+.kpi-grid{
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+.kpi-card {
+    background: #14243a;
+    border: 1px solid #2a4262;
+    border-radius: 12px;
+    padding: 22px;
+}
+.kpi-card :hover{
+    border: #438cff;
+transform: translateY(-3px);
+}
+.kpi-card span{
+
+
+    color: #91a8c5;
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    
+}
+.kpi-card h2{
+    color: #54a5ff;
+    font-size: 25px;
+    margin: 14px 8px ;
+}
+.kpi-card p{
+    color: #91a8c5;
+    font-size: 12px;
+    
+    
+}
+/* ================= SECTION HEADING ================= */
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Section title */
+.section-heading h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+/* Section description */
+.section-heading p {
+    color: #91a8c5;
+}
+
+/* Live monitoring indicator */
+.live-tag {
+    color: #39d6a0;
+    background: #12382f;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+/* ================= PANEL STYLING ================= */
+.panel {
+    padding: 22px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+/* Panel heading arrangement */
+.panel-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+/* Panel titles */
+.panel-title h2,
+.panel h2 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+/* Panel descriptions */
+.panel-title p {
+    color: #91a8c5;
+    font-size: 12px;
+}
+/* ================= SEARCH AND TABLE ================= */
+
+/* Search input and telemetry dropdown */
+#rover-search,
+.metric-heading select {
+    background: #0b1627;
+    border: 1px solid #2a4262;
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+}
+
+/* Allows the table to scroll horizontally on smaller screens */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Rover table layout */
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+/* Table cell spacing and borders */
+th,
+td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #2a4262;
+    text-align: left;
+    font-size: 12px;
+}
+
+/* Table column headings */
+th {
+    color: #91a8c5;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Table data */
+td {
+    color: #dce8f8;
+}
+
+/* Makes rover rows clickable */
+tbody tr {
+    cursor: pointer;
+}
+
+/* Highlights a row when hovered */
+tbody tr:hover {
+    background: #1b304b;
+}
+
+/* Highlights the currently selected rover */
+tbody tr.selected-row {
+    background: #254568;
+    outline: 1px solid #438cff;
+}
+
+/* Shows rover status in green */
+tbody td:nth-child(3) {
+    color: #39d6a0;
+    font-weight: bold;
+}
+
+/* Information displayed below the table and chart */
+.table-note,
+.metric-note {
+    color: #91a8c5;
+    font-size: 12px;
+    margin-top: 12px;
+}
